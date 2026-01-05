@@ -1,0 +1,22 @@
+{
+  "name": "node-mongo-redis-api",
+  "version": "1.0.0",
+  "description": "Production-ready Node.js backend with Express, MongoDB, Redis, and JWT",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^8.0.3",
+    "redis": "^4.6.12",
+    "jsonwebtoken": "^9.0.2",
+    "bcrypt": "^5.1.1",
+    "dotenv": "^16.3.1"
+  }
+}
